@@ -2,6 +2,7 @@
   "name": "nodejs",
   "version": "1,0,0",
   "description": "Thsi is a node project",
+  "packageManager": "npm@12.2.3"
   "main": "index.js",
   "author": "",
   "repository": "",
@@ -17,5 +18,4 @@
   "engines": {
     "node": ">=14"
   }
-  "packageManager": "npm@10.8.2"
 }
